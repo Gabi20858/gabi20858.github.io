@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabi Tarași Portofoliu</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+/* Plan: stilul captions din clipurile lui (alb mic + auriu mare) pe albastru de seară; reel-uri 9:16 în grilă. O singură temă. */
+:root{--bg:#0d1626;--panel:#15233a;--line:#2a3b59;--text:#f4f6fa;--muted:#a9b6cc;--gold:#f4c04d;--font:'Poppins',system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:400 16px/1.65 var(--font)}
+main{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{text-wrap:balance;line-height:1.1}
+a{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.hero{padding:56px 0 40px}
+.hero p.who{color:var(--muted);font-weight:500}
+.hero h1{margin:14px 0 18px;font-weight:700;font-size:clamp(2.4rem,9vw,4.8rem)}
+.hero h1 small{display:block;font-size:.4em;font-weight:500;margin-bottom:6px}
+.hero h1 em{display:block;color:var(--gold);font-style:italic;font-weight:600}
+.hero .lead{max-width:56ch;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;border:1px solid var(--gold);font-weight:500;text-decoration:none}
+.btn.fill{background:var(--gold);color:#14100a}
+</style>
+<header class="hero">
+  <p class="who">Gabi Tarași, București</p>
+  <h1><small>montez clipuri scurte pentru</small>Reels <em>și TikTok</em></h1>
+  <p class="lead">Editare video, subtitrări animate și social media, cu un an de experiență la Asociația MIA. Caut un rol flexibil sau colaborări ca video editor ori social media manager.</p>
+  <div class="actions">
+    <a class="btn fill" href="#clipuri">Vezi clipurile</a>
+    <a class="btn" href="#contact">Contactează-mă</a>
+  </div>
+</header>
+
+<style>
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-size:1.8rem;margin-bottom:22px}
+.reels{display:grid;gap:34px 22px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.reel{min-width:0;max-width:360px;width:100%;margin:0 auto}
+.reel video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;border-radius:14px;border:1px solid var(--line)}
+.reel h3{font-size:1.1rem;margin:14px 0 4px}
+.reel p{color:var(--muted);font-size:.92rem}
+.reel .len{color:var(--gold);font-weight:500;font-variant-numeric:tabular-nums}
+.note{margin-top:26px;color:var(--muted);font-size:.85rem}
+</style>
+<section id="clipuri">
+  <h2>Clipuri</h2>
+  <div class="reels">
+    <article class="reel">
+      <video controls playsinline preload="none" poster="montaj.jpg" src="montaj.mp4"></video>
+      <h3>Test drive, mai multe mașini</h3>
+      <p><span class="len">26 s</span> · Montaj POV în ritm rapid, cu numele fiecărui model pe ecran. Proiect de facultate cu Autoerebus.</p>
+    </article>
+    <article class="reel">
+      <video controls playsinline preload="none" poster="mercedes.jpg" src="mercedes.mp4"></video>
+      <h3>3 motive pentru un Mercedes E-Class</h3>
+      <p><span class="len">50 s</span> · Prezentare auto cu structură pe motive, subtitrări animate și iconițe. Proiect de facultate cu Autoerebus.</p>
+    </article>
+    <article class="reel">
+      <video controls playsinline preload="none" poster="audi.jpg" src="audi.mp4"></video>
+      <h3>Audi A6, „aici trebuie un edit șmecher”</h3>
+      <p><span class="len">23 s</span> · Hook care păcălește așteptarea, apoi detalii și preț pe ecran. Proiect de echipă la facultate.</p>
+    </article>
+    <article class="reel">
+      <video controls playsinline preload="none" poster="vclass.jpg" src="vclass.mp4"></video>
+      <h3>Transfer premium cu Mercedes V-Class</h3>
+      <p><span class="len">78 s</span> · Povestea unei curse private, de la pregătirea mașinii până la destinație, cu text în engleză pe ecran. Inițiativa mea pentru Bud's Cab.</p>
+    </article>
+    <article class="reel">
+      <video controls playsinline preload="none" poster="concert.jpg" src="concert.mp4"></video>
+      <h3>Concert Tineri Golgota, detalii de acces</h3>
+      <p><span class="len">53 s</span> · Data, ora, transportul și parcarea, puse clar pe ecran.</p>
+    </article>
+    <article class="reel">
+      <video controls playsinline preload="none" poster="itp.jpg" src="itp.mp4"></video>
+      <h3>Demo: apeluri pierdute la o stație ITP</h3>
+      <p><span class="len">13 s</span> · Motion graphics pentru un asistent automat. Ecranele și sumele sunt ilustrative.</p>
+    </article>
+  </div>
+  <p class="note">Lucrez cu un flux de editare asistat de instrumente AI.</p>
+</section>
+
+<style>
+.jobs{list-style:none;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.jobs li{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.jobs h3{font-size:1.1rem;margin-bottom:4px}
+.jobs .when{color:var(--gold);font-weight:500;font-size:.88rem;margin-bottom:10px}
+.jobs p:last-child{color:var(--muted);font-size:.94rem}
+.jobs li.main{grid-column:1/-1}
+.jobs li.main p:last-child{max-width:70ch}
+</style>
+<section id="experienta">
+  <h2>Experiență</h2>
+  <ul class="jobs">
+    <li class="main">
+      <h3>Asociația MIA, social media și video</h3>
+      <p class="when">februarie 2023 – februarie 2024 · echipă de 3–4 oameni</p>
+      <p>Scripturi, editare în Premiere Pro, subtitrări în Descript și filmări de testimoniale după tabere. Plan de conținut pornit cu aproximativ 6 luni înainte de tabără, materiale statice, 2–3 clipuri pe săptămână, story-uri de la evenimente și răspunsuri la mesajele celor interesați. Săptămânile de tabără aveau peste 100 de locuri și toate se ocupau.</p>
+    </li>
+    <li>
+      <h3>Tineret Golgota București</h3>
+      <p class="when">în prezent · voluntar</p>
+      <p>Administrez pagina și story-urile, urmăresc planul de postări, filmez cu telefonul și editez.</p>
+    </li>
+    <li>
+      <h3>Autoerebus</h3>
+      <p class="when">proiect de facultate</p>
+      <p>3 clipuri pentru promovarea mașinilor, gândite pentru notorietate, la începutul funnelului.</p>
+    </li>
+    <li>
+      <h3>Bud's Cab</h3>
+      <p class="when">inițiativă proprie</p>
+      <p>Clip de prezentare pentru un transfer privat de la aeroport în București cu un Mercedes V-Class. Proprietarului i-a plăcut și mi l-a cerut.</p>
+    </li>
+  </ul>
+</section>
+
+<style>
+.about{display:grid;gap:30px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.about>div{min-width:0}
+.about p+p{margin-top:14px}
+.about ul{list-style:none}
+.about li{padding:12px 0;border-bottom:1px solid var(--line)}
+.about li b{color:var(--gold);font-weight:500;display:block}
+</style>
+<section id="despre">
+  <h2>Despre mine</h2>
+  <div class="about">
+    <div>
+      <p>Sunt Gabi, am 22 de ani și sunt student în anul II la Facultatea de Administrație și Afaceri, Universitatea din București.</p>
+      <p>Îmi construiesc brandul pe Instagram și TikTok, la <a href="https://www.instagram.com/gabi.growthjourney/" target="_blank" rel="noopener">@gabi.growthjourney</a>, cu peste 1.000 de urmăritori. Fac și automatizări și agenți AI pentru afaceri.</p>
+      <p>Îmi place domeniul și vreau să învăț mai departe, inclusiv media buying.</p>
+    </div>
+    <ul>
+      <li><b>Editare video</b>Reels, TikTok, Shorts în format vertical</li>
+      <li><b>Subtitrări și grafică</b>Captions animate, iconițe, motion graphics scurte</li>
+      <li><b>Social media</b>Idei, scripturi, plan de conținut, story-uri, publicare și mesaje</li>
+      <li><b>Filmare</b>Cu telefonul, la evenimente și pentru clipuri scurte</li>
+      <li><b>Instrumente</b>Premiere Pro, Descript și instrumente AI</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.mail{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:18px}
+.mail a.addr{font-size:clamp(1.05rem,4.6vw,1.6rem);font-weight:700;overflow-wrap:anywhere}
+.mail button{font:500 .9rem var(--font);background:none;color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 18px;cursor:pointer}
+footer{padding:20px 0 40px;color:var(--muted);font-size:.85rem}
+</style>
+<section id="contact">
+  <h2>Hai să lucrăm</h2>
+  <p>Trimite-mi pe scurt ce clipuri ai nevoie și până când.</p>
+  <div class="mail">
+    <a class="addr" href="mailto:tarasigabriel@gmail.com">tarasigabriel@gmail.com</a>
+    <button type="button" id="copy">Copiază adresa</button>
+  </div>
+</section>
+<footer>Gabi Tarași · București</footer>
+</main>
+<script>
+const vids=[...document.querySelectorAll('video')];
+vids.forEach(v=>v.addEventListener('play',()=>vids.forEach(o=>{if(o!==v)o.pause()})));
+const b=document.getElementById('copy');
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('tarasigabriel@gmail.com');b.textContent='Copiată'}catch(e){b.textContent='Selectează adresa și copiază'}});
+</script>
+</body>
+</html>
